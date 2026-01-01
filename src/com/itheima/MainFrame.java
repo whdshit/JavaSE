@@ -37,21 +37,21 @@ public class MainFrame extends JFrame implements KeyListener, ActionListener {
         getContentPane().removeAll();
 
         if(loseFlag == 2){
-            JLabel loseLabel = new JLabel(new ImageIcon("D:\\image\\gameOver.png"));
+            JLabel loseLabel = new JLabel(new ImageIcon("resource/image/gameOver.png"));
             loseLabel.setBounds(90,100,334,228);
             getContentPane().add(loseLabel);
         }
 
         for (int i = 0; i < 4; i++) {
             for (int j = 0; j < 4; j++) {
-                JLabel image = new JLabel(new ImageIcon("D:\\image\\" + datas[i][j] + ".png"));
+                JLabel image = new JLabel(new ImageIcon("resource/image/" + datas[i][j] + ".png"));
                 image.setBounds(50 + 100 * j,50 + 100 * i,100,100);
                 getContentPane().add(image);
             }
         }
 
         //加入背景图片
-        JLabel background = new JLabel(new ImageIcon("D:\\image\\Background.png"));
+        JLabel background = new JLabel(new ImageIcon("resource/image/background.png"));
         background.setBounds(40,40,420,420);
         getContentPane().add(background);
 
